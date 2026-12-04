@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CASA_MAGIC — The Magic of Sweetness</title>
+  <!-- Google Fonts (Latin & Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Cinzel:wght@500;700&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="brand">
+        <div class="crown-icon"><i class="fa-solid fa-crown"></i></div>
+        <div class="brand-text">
+          <span class="brand-name">CASA_MAGIC</span>
+          <span class="brand-tagline">— The Magic of Sweetness —</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-item active"><i class="fa-solid fa-house"></i> <span data-i18n="navHome">Home</span></a>
+        <a href="#sweets" class="nav-item"><i class="fa-solid fa-cake-candles"></i> <span data-i18n="navSweets">Our Sweets</span></a>
+        <a href="#about" class="nav-item"><i class="fa-solid fa-grip"></i> <span data-i18n="navAbout">About Us</span></a>
+        <a href="#services" class="nav-item"><i class="fa-solid fa-star"></i> <span data-i18n="navServices">Our Services</span></a>
+        <a href="#contact" class="nav-item"><i class="fa-solid fa-envelope"></i> <span data-i18n="navContact">Contact</span></a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Language Switcher -->
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="ar">عربي</option>
+        </select>
+
+        <!-- Currency Switcher -->
+        <button id="currencyToggle" class="currency-btn" title="Switch Currency">MAD</button>
+
+        <button id="searchOpenBtn" class="icon-btn" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <div class="divider"></div>
+        <button id="cartOpenBtn" class="icon-btn cart-btn" aria-label="Shopping Cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-only" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-container">
+      <div class="hero-emblem">
+        <div class="gold-line"></div>
+        <i class="fa-solid fa-crown hero-crown"></i>
+        <div class="gold-line"></div>
+      </div>
+
+      <h1 class="hero-title">CASA_MAGIC</h1>
+
+      <div class="hero-subtitle-wrap">
+        <span class="gold-line short"></span>
+        <p class="hero-subtitle">The Magic of Sweetness</p>
+        <span class="gold-line short"></span>
+      </div>
+
+      <div class="ornament-divider">
+        <span class="gold-line"></span>
+        <i class="fa-solid fa-spa"></i>
+        <span class="gold-line"></span>
+      </div>
+
+      <a href="#sweets" class="cta-btn">
+        <span data-i18n="heroCta">Discover Our Sweets</span> <i class="fa-solid fa-arrow-right rtl-flip"></i>
+      </a>
+    </div>
+
+    <!-- Trust Badges Bar -->
+    <div class="trust-bar">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <i class="fa-regular fa-gem"></i>
+          <span data-i18n="trustQuality">Premium Quality</span>
+        </div>
+        <div class="trust-item">
+          <i class="fa-solid fa-truck-fast"></i>
+          <span data-i18n="trustDelivery">Fast Delivery</span>
+        </div>
+        <div class="trust-item">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span data-i18n="trustPayment">Secure Payment</span>
+        </div>
+        <div class="trust-item">
+          <i class="fa-regular fa-heart"></i>
+          <span data-i18n="trustLove">Made with Love</span>
+        </div>
+      </div>
+    </div>
+    <div class="arabesque-border"></div>
+  </section>
+
+  <!-- Our Sweets Catalog -->
+  <section id="sweets" class="section sweets-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="sweetsKicker">Royal Moroccan Patisserie</span>
+        <h2 class="section-title" data-i18n="sweetsTitle">Our Signature Sweets</h2>
+        <p class="section-desc" data-i18n="sweetsDesc">Handcrafted daily in Casablanca using pure almond paste, organic honey, orange blossom water, and roasted sesame.</p>
+      </div>
+
+      <!-- Category Filters -->
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-category="all" data-i18n="catAll">All Sweets</button>
+        <button class="filter-btn" data-category="almond" data-i18n="catAlmond">Almond Delights</button>
+        <button class="filter-btn" data-category="honey" data-i18n="catHoney">Honey & Sesame</button>
+        <button class="filter-btn" data-category="gift" data-i18n="catGift">Royal Gift Boxes</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="section about-section">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-frame">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrF6L49L1u6NFRbBMqhvLm9u8JjZSu79m-NiO9C8gHww&s=10g">
+          <div class="about-badge">
+            <strong>100%</strong>
+            <span data-i18n="aboutBadge">Artisanal Heritage</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-kicker" data-i18n="aboutKicker">Our Heritage</span>
+        <h2 class="section-title" data-i18n="aboutTitle">Where Tradition Meets Royal Elegance</h2>
+        <p data-i18n="aboutP1">At CASA_MAGIC, every pastry tells a story of Moroccan hospitality. Born in the heart of Casablanca, our master pastry chefs combine ancestral recipes with refined presentation.</p>
+        <p data-i18n="aboutP2">We select only Beldi almonds, pure Atlas blossom honey, Damascus rose petals, and cold-pressed argan oil to deliver an unforgettable sensory experience.</p>
+        <div class="about-stats">
+          <div class="stat-box">
+            <h4>35+</h4>
+            <span data-i18n="statRecipes">Authentic Recipes</span>
+          </div>
+          <div class="stat-box">
+            <h4>15k+</h4>
+            <span data-i18n="statClients">Happy Clients</span>
+          </div>
+          <div class="stat-box">
+            <h4>24h</h4>
+            <span data-i18n="statDelivery">Fresh Delivery</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Services -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="servicesKicker">Bespoke Experiences</span>
+        <h2 class="section-title" data-i18n="servicesTitle">Our Royal Services</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-ring"></i></div>
+          <h3 data-i18n="srv1Title">Weddings & Celebrations</h3>
+          <p data-i18n="srv1Desc">Custom-designed silver and gold platters for Moroccan weddings, engagements, and family milestones.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-gift"></i></div>
+          <h3 data-i18n="srv2Title">Luxury Corporate Gifting</h3>
+          <p data-i18n="srv2Desc">Personalized velvet and gold-embossed gift boxes for Ramadan, Eid, and prestigious corporate events.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-plane-departure"></i></div>
+          <h3 data-i18n="srv3Title">Express Worldwide Shipping</h3>
+          <p data-i18n="srv3Desc">Sealed freshness packaging delivered across Morocco within 24 hours and internationally in 72 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Custom Order -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-kicker" data-i18n="contactKicker">Get In Touch</span>
+        <h2 class="section-title" data-i18n="contactTitle">Order Custom Platters</h2>
+        <p data-i18n="contactDesc">Planning an event or craving a custom selection? Send us your request via WhatsApp and our concierge will assist you immediately.</p>
+        <ul class="contact-details">
+          <li><i class="fa-solid fa-location-dot"></i> Boulevard d'Anfa, Quartier Racine, Casablanca</li>
+          <li><i class="fa-solid fa-phone"></i> +212 5 22 00 88 99</li>
+          <li><i class="fa-solid fa-envelope"></i> concierge@casamagic.ma</li>
+          <li><i class="fa-solid fa-clock"></i> 09:00 AM — 10:00 PM</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <h3 data-i18n="formTitle">Send a Sweet Inquiry</h3>
+        <div class="form-group">
+          <input type="text" id="custName" data-i18n-placeholder="phName" placeholder="Full Name" required />
+        </div>
+        <div class="form-group">
+          <input type="tel" id="custPhone" data-i18n-placeholder="phPhone" placeholder="Phone / WhatsApp Number" required />
+        </div>
+        <div class="form-group">
+          <select id="custOccasion">
+            <option value="Personal Order">Personal Order / طلب شخصي</option>
+            <option value="Wedding / Engagement">Wedding / مناسبة زفاف</option>
+            <option value="Eid / Ramadan Box">Eid / Ramadan Box / علبة العيد</option>
+            <option value="Corporate Event">Corporate Event / مناسبة شركات</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea id="custMsg" rows="4" data-i18n-placeholder="phMsg" placeholder="Tell us about your desired sweets or quantity..." required></textarea>
+        </div>
+        <button type="submit" class="cta-btn full-width">
+          <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btnSendWa">Send via WhatsApp</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="brand">
+        <div class="crown-icon"><i class="fa-solid fa-crown"></i></div>
+        <div class="brand-text">
+          <span class="brand-name">CASA_MAGIC</span>
+          <span class="brand-tagline">— The Magic of Sweetness —</span>
+        </div>
+      </div>
+      <p class="copyright">© 2026 CASA_MAGIC Patisserie. All rights reserved.</p>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" id="footerWaLink"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3><i class="fa-solid fa-crown"></i> <span data-i18n="cartTitle">Your Royal Basket</span></h3>
+      <button id="cartCloseBtn" class="icon-btn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="form-group">
+        <input type="text" id="checkoutAddress" data-i18n-placeholder="phAddress" placeholder="Your City & Delivery Address..." />
+      </div>
+      <div class="cart-total-row">
+        <span data-i18n="totalLabel">Total Amount</span>
+        <strong id="cartTotal">0 MAD</strong>
+      </div>
+      <button id="checkoutBtn" class="cta-btn whatsapp-btn full-width">
+        <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btnCheckout">Order on WhatsApp</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Search Modal -->
+  <div class="search-modal" id="searchModal">
+    <div class="search-box">
+      <div class="search-input-wrap">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="searchInput" data-i18n-placeholder="phSearch" placeholder="Search Kaab El Ghazal, Briouates, Gift Boxes..." />
+        <button id="searchCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
